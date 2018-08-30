@@ -22,5 +22,17 @@ The Android app is available from the Google Play Store  - [https://play.google.
 
 It can also be built from source by importing the project in Android Studio after cloning the repository.
 
+## Setting up the DTN
+
+After installing, launch the app on all the devices. The following permissions are required:
+
+* Location - for Nearby Connections
+* File Access - for writing files to the internal storage directory
+* Contacts (optional) - for extracting the device user's E-mail ID
+
+Press the 'Start Broadcasting' button to start searching for other devices running Vectors. On finding another device with Vectors running, the two devices will automatically try to negotiate a connection. Once the two devices are successfully connected, they will exchange the lists of video chunks available on each. These video chunks are transferred till both the devices have the same files (copy counts of video chunks permitting) or till the Bluetooth connection disconnects due to poor signal.
+
+For more information on how to set up the server to transfer video chunks in the network, please see the "Experimental Setup" section.
+
 
 
