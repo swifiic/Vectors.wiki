@@ -10,4 +10,5 @@ For more details about the DTN routing algorithm and connection state diagram, p
 
 # Components
 
-The Vectors project consists of a server and an Android component.
+The Vectors project consists of the [Android app](https://github.com/swifiic/Vectors/tree/master/vectors) and [scripts](https://github.com/swifiic/Vectors/tree/master/server) for running on the sender and receiver computers. The code for both the sender and receiver is in the `server` sub-folder of the Vectors repository.
+
