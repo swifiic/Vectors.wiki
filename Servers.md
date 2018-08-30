@@ -85,6 +85,7 @@ push_at_src.sh        - called by src_cron_video.sh to push content to device
 rcvr_cron.sh          - script scheduled on destination / sink / receiver to pull out the video bundles
 txfr_at_dest.sh       - called by rcvr_cron.sh to pull files and generate the cumulative ack
 video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction```
+```
 
 ## Capturing and Compressing Video
 
