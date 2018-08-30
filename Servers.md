@@ -48,31 +48,27 @@ aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aper
 Then run setup.sh ; e.g.
 aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
 
-************************
-Running cron job.
-************************
-Add new cron job to crontab:
-crontab –e
+#### Running cron job
 
-An example command would be “0 0 * * * /path/to/script.sh”. This
+Add new cron job to crontab: `crontab –e`
+
+An example command would be `0 0 * * * /path/to/script.sh`. This
 would mean that the shell script will exactly execute at midnight every
 night.
 
-To save the changes to the crontab that you just made, hit ESC key, and
-then type :w followed by :q to exit.
+To save the changes to the `crontab` that you just made, hit `ESC` key, and
+then type `:w` followed by `:q` to exit.
 
-To list existing cron jobs:
-    crontab –l
+To list existing cron jobs: `crontab –l`
 
-To remove an existing cron job:
-    crontab -r
+To remove an existing cron job: `crontab -r`
 
 #### Binaries and CFG files
 
-The binaries are copied into /var/spool/vectors/bin
-The CFG files are copied into /var/spool/vectors/cfg
-The recorded samples are stored in /var/spool/vectors/rec
-There is a file named counter which takes care of the sample sequence number. It is located at /var/spool/vectors/counter
+The binaries are copied into `/var/spool/vectors/bin`
+The CFG files are copied into `/var/spool/vectors/cfg`
+The recorded samples are stored in `/var/spool/vectors/rec`
+There is a file named counter which takes care of the sample sequence number. It is located at `/var/spool/vectors/counter`
 
 #### Details of script files
 
