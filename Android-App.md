@@ -14,4 +14,13 @@ Vectors consists of an Android app used for making the DTN of Android devices. I
 * Nexus 9
 * One Plus 5(T)
 
-The major limiting factor is the device's ability to keep the Bluetooth connection active once connected to another device. Due to the device firmware's energy management features, the Bluetooth radio may not be active long enough for stable connections. This is largely vendor specific. Oppo phones have had several issues when it coems to this.
+The major limiting factor is the device's ability to keep the Bluetooth connection active once connected to another device. Due to the device firmware's energy management features, the Bluetooth radio may not be active long enough for stable connections. This is largely vendor specific. Oppo phones have had several issues when it comes to this.
+
+## Installation
+
+The Android app is available from the Google Play Store  - [https://play.google.com/store/apps/details?id=in.swifiic.vectors](https://play.google.com/store/apps/details?id=in.swifiic.vectors)
+
+It can also be built from source by importing the project in Android Studio after cloning the repository.
+
+
+
