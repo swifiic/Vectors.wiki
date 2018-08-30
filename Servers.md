@@ -36,21 +36,21 @@ make
 
 The source and destination scripts to generate the video bursts and compute / decode received videos.
 
-**************
-Initial Setup
-**************
+#### Initial Setup
 
 Download JSVM and SHM code and unzip to appropriate folder
 
-First runs setup_asroot.sh with sudo ; e.g.
-aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aperture/vectors/server
+First runs `setup_asroot.sh` with `sudo`, for example: 
 
-Then run setup.sh ; e.g.
-aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
+`aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aperture/vectors/server`
 
-#### Running cron job
+Then run `setup.sh`, for example:
 
-Add new cron job to crontab: `crontab –e`
+`aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM`
+
+#### Running the cron job
+
+Add new cron job to `crontab`: `crontab –e`
 
 An example command would be `0 0 * * * /path/to/script.sh`. This
 would mean that the shell script will exactly execute at midnight every
