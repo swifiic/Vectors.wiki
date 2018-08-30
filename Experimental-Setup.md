@@ -19,3 +19,7 @@ For setting up a DTN using Vectors, it is recommended to use the following:
 
 Android devices are used for transferring files over the DTN using Bluetooth. Some device OEMs have comparatively better performance than others such as Xiaomi, Lenovo/Motorola, and Samsung. It is suggested to have around 8-16 devices for creating the DTN. This will lead to better video adaptation and more opportunistic contacts.
 
+## Setting up Devices
+
+TBA
+
