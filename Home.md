@@ -1,4 +1,4 @@
-# About
+## About
 
 Vectors (Video communication through opportunistic relays and scalable video coding) is a Disruption Tolerant Networks (DTNs) research project developed at BITS Pilani, Hyderabad Campus.
 
@@ -8,7 +8,7 @@ This DTN of Android devices is used for transferring [SHVC](https://mpeg.chiarig
 
 For more details about the DTN routing algorithm and connection state diagram, please refer to the research paper.
 
-# Components
+## Components
 
 The Vectors project consists of the [Android app](https://github.com/swifiic/Vectors/tree/master/vectors) and [scripts](https://github.com/swifiic/Vectors/tree/master/server) for running on the sender and receiver computers. The code for both the sender and receiver is in the `server` sub-folder of the Vectors repository.
 
