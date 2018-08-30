@@ -73,19 +73,18 @@ There is a file named counter which takes care of the sample sequence number. It
 #### Details of script files
 
 ```
-setup_asroot.sh - first file to be run for installation with sudo to create the required folders
-setup.sh        - main file that installs the scripts and config
-checkDirs.sh  - verifies permissions etc. after installation is done by setup_asroot.sh
-data_analysis.sh - for trend analysis - generally not required during setup and run
+setup_asroot.sh       - first file to be run for installation with sudo to create the required folders
+setup.sh              - main file that installs the scripts and config
+checkDirs.sh          - verifies permissions etc. after installation is done by setup_asroot.sh
+data_analysis.sh      - for trend analysis - generally not required during setup and run
 src_cron_ack_pull.sh  - script that is scheduled using cron to pull the acks from the device at Source
 src_cron_video.sh     - script that pushes the payloads by calling push_at_src.sh
-video_record_1L.sh  - called by src_cron_video.sh to generate the video with 1 spatial layer
-video_record_2L.sh  - called by src_cron_video.sh to generate the video with 2 spatial layers
-push_at_src.sh      - called by src_cron_video.sh to push content to device
+video_record_1L.sh    - called by src_cron_video.sh to generate the video with 1 spatial layer
+video_record_2L.sh    - called by src_cron_video.sh to generate the video with 2 spatial layers
+push_at_src.sh        - called by src_cron_video.sh to push content to device
 rcvr_cron.sh          - script scheduled on destination / sink / receiver to pull out the video bundles
-txfr_at_dest.sh     - called by rcvr_cron.sh to pull files and generate the cumulative ack
-video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction
-```
+txfr_at_dest.sh       - called by rcvr_cron.sh to pull files and generate the cumulative ack
+video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction```
 
 ## Capturing and Compressing Video
 
