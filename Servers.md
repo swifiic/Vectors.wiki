@@ -86,3 +86,11 @@ rcvr_cron.sh          - script scheduled on destination / sink / receiver to pul
 txfr_at_dest.sh     - called by rcvr_cron.sh to pull files and generate the cumulative ack
 video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction
 ```
+
+## Capturing and Compressing Video
+
+TBA
+
+## Pushing Video to the Android Device
+
+TBA
