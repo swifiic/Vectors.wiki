@@ -4,15 +4,17 @@ For setting up a DTN using Vectors, it is recommended to use the following:
 
 ### Sender Computer
 
-* Webcam for capturing video - any Video4Linux2 webcam should work
 * Quad-core or octa-core CPU - SHVC encodes video in software which is greatly benefited by higher CPU core counts. Intel IvyBridge Desktop i5's and higher are recommended
 * 8GB RAM or better
+* Ubuntu 16.04
+* A Webcam for capturing video - any Video4Linux2 webcam should work
 * An Android device connected to the sender computer with ADB enabled - the computer will push video chunk files to the Android device over ADB
 
 ### Receiver Computer
 
 * Dual-core CPU or better
 * 2GB RAM or better
+* Ubuntu 16.04
 * An Android device connected to the sender computer with ADB enabled - the computer will pull video chunk files from the Android device over ADB
 
 ### Android Devices
