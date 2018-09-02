@@ -10,7 +10,9 @@ The code for the servers (sender and receiver) are split among three folders:
 
 Checkout the code from SVN:
 
-`svn export https://hevc.hhi.fraunhofer.de/svn/svn_SHVCSoftware/tags/SHM-12.4/ SHM-12.4`
+```
+svn export https://hevc.hhi.fraunhofer.de/svn/svn_SHVCSoftware/tags/SHM-12.4/ SHM-12.4
+```
 
 Build the code:
 
@@ -23,7 +25,9 @@ We also use DownConvertStatic binary in JSVM to down scale the recorded sample.
 
 To download and build the JSVM binaries:
 
-`git clone https://github.com/floriandejonckheere/jsvm.git`
+```
+git clone https://github.com/floriandejonckheere/jsvm.git
+```
 
 Build the code:
 
@@ -42,11 +46,15 @@ Download JSVM and SHM code and unzip to appropriate folder
 
 First runs `setup_asroot.sh` with `sudo`, for example: 
 
-`aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aperture/vectors/server`
+```
+aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aperture/vectors/server
+```
 
 Then run `setup.sh`, for example:
 
-`aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM`
+```
+aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
+```
 
 #### Running the cron job
 
