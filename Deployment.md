@@ -1,6 +1,6 @@
 ## Hardware Required
 
-For setting up a DTN using Vectors, it is recommended to use the following:
+For setting up an Opportunistic Network using Vectors, it is recommended to use the following:
 
 ### Sender Computer
 
@@ -19,9 +19,9 @@ For setting up a DTN using Vectors, it is recommended to use the following:
 
 ### Android Devices
 
-Android devices are used for transferring files over the DTN using Bluetooth. Some device OEMs have comparatively better performance than others such as Xiaomi, Lenovo/Motorola, and Samsung. It is suggested to have around 8-16 devices for creating the DTN. This will lead to better video adaptation and more opportunistic contacts.
+Android devices are used for transferring files over the network using Bluetooth. Some device OEMs have comparatively better performance than others such as Xiaomi, Lenovo/Motorola, and Samsung. It is suggested to use around 8-16 devices. This will lead to better video adaptation and more opportunistic contacts.
 
 ## Setting up Devices
 
-TBA
+Setup the Android phones and the sender / receiver computer by following the instructions in the [Android Apps](https://github.com/swifiic/Vectors/wiki/Android-App) and [Ubuntu PC nodes](https://github.com/swifiic/Vectors/wiki/Ubuntu-PC-Nodes) respectively. 
 
