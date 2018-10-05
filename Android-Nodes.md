@@ -32,4 +32,4 @@ After installing, launch the app on all the participating devices. The following
 
 Press the 'Start Broadcasting' button to start searching for other devices running Vectors. On finding another device with Vectors running, the two devices will automatically try to negotiate a connection. Once the two devices are successfully connected, they will exchange the lists of video chunks available on each. These video chunks are transferred till both the devices have the same files (copy counts of video chunks permitting) or till the Bluetooth connection disconnects due to poor signal.
 
-An Android device must be connected to both the source computer and the destination computer for transferring the files to other nodes in the network. For more information on how to set up the server to transfer video chunks in the network, please see the "Experimental Setup" section.
+An Android device must be connected to both the source computer and the destination computer for transferring the files to other nodes in the network. For more information on how to set up the network, please see the [Deployment](https://github.com/swifiic/Vectors/wiki/Deployment) section.
