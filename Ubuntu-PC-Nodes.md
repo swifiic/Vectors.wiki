@@ -47,21 +47,20 @@ Download JSVM and SHM code and unzip to appropriate folder
 First runs `setup_asroot.sh` with `sudo`: 
 
 ```
-sudo bash setup_asroot.sh /home/aperture/vectors/server
+sudo bash setup_asroot.sh $HOME/vectors/server
 ```
 
 Then run `setup.sh`:
 
 ```
-bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
+bash setup.sh $HOME/vectors/server $HOME/Downloads/SHM-12.4 $HOME/Downloads/JSVM-master/JSVM
 ```
 
 #### Running the cron job
 
 Add new cron job to `crontab`: `crontab –e`
 
-An example command would be `*/5 * * * * /path/to/script.sh`. This
-would mean that the shell script will exactly execute every five minutes.
+An example command would be `*/5 * * * * /path/to/script.sh`. This would mean that the shell script will exactly execute every five minutes.
 
 To save the changes to the `crontab` that you just made, hit `ESC` key, and
 then type `:w` followed by `:q` to exit.
@@ -77,7 +76,7 @@ The CFG files are copied into `/var/spool/vectors/cfg`
 The recorded samples are stored in `/var/spool/vectors/rec`
 There is a file named counter which takes care of the sample sequence number. It is located at `/var/spool/vectors/counter`
 
-#### Details of script files
+#### Details of Script Files
 
 ```
 setup_asroot.sh       - first file to be run for installation with sudo to create the required folders
@@ -96,5 +95,5 @@ video_combiner.sh     - at destination to create video using the received payloa
 
 ## Capturing and Compressing Video
 
-Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed.
+Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed. The parameters of the video feed can be set by editing `video_record_2L.sh`. 
 
