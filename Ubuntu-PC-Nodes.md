@@ -1,7 +1,7 @@
-The code for the servers (sender and receiver) are split among three folders:
+The code for the Ubuntu PC nodes (sender and receiver) are split among three folders:
 
-* `cfg`     - JSVM / Scalble video config files
-* `scripts` - multiple scripts based on deplayment scenario - refer README here
+* `cfg`     - JSVM / Scalable video config files
+* `scripts` - multiple scripts based on deployment scenario
 * `src`     - SVC layer extraction at source and combination at sink/destination
 
 ## Installation
