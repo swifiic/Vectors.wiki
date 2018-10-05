@@ -38,31 +38,30 @@ make
 
 ### Setup Scripts
 
-The source and destination scripts to generate the video bursts and compute / decode received videos.
+The source and destination scripts to generate the video bursts and decode the received video chunk files.
 
 #### Initial Setup
 
 Download JSVM and SHM code and unzip to appropriate folder
 
-First runs `setup_asroot.sh` with `sudo`, for example: 
+First runs `setup_asroot.sh` with `sudo`: 
 
 ```
-aperture@aperture:~/vectors/server/scripts$ sudo bash setup_asroot.sh /home/aperture/vectors/server
+sudo bash setup_asroot.sh /home/aperture/vectors/server
 ```
 
-Then run `setup.sh`, for example:
+Then run `setup.sh`:
 
 ```
-aperture@aperture:~/vectors/server/scripts$ bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
+bash setup.sh /home/aperture/vectors/server /home/aperture/Downloads/SHM-12.4 /home/aperture/Downloads/JSVM-master/JSVM
 ```
 
 #### Running the cron job
 
 Add new cron job to `crontab`: `crontab –e`
 
-An example command would be `0 0 * * * /path/to/script.sh`. This
-would mean that the shell script will exactly execute at midnight every
-night.
+An example command would be `*/5 * * * * /path/to/script.sh`. This
+would mean that the shell script will exactly execute every five minutes.
 
 To save the changes to the `crontab` that you just made, hit `ESC` key, and
 then type `:w` followed by `:q` to exit.
@@ -97,8 +96,5 @@ video_combiner.sh     - at destination to create video using the received payloa
 
 ## Capturing and Compressing Video
 
-TBA
+Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed.
 
-## Pushing Video to the Android Device
-
-TBA
