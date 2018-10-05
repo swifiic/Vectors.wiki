@@ -23,5 +23,5 @@ Android devices are used for transferring files over the network using Bluetooth
 
 ## Setting up Devices
 
-Setup the Android phones and the sender / receiver computer by following the instructions in the [Android Apps](https://github.com/swifiic/Vectors/wiki/Android-App) and [Ubuntu PC nodes](https://github.com/swifiic/Vectors/wiki/Ubuntu-PC-Nodes) respectively. 
+Setup the Android phones and the sender / receiver computer by following the instructions in the [Android Apps](https://github.com/swifiic/Vectors/wiki/Android-App) and [Ubuntu PC nodes](https://github.com/swifiic/Vectors/wiki/Ubuntu-PC-Nodes) sections respectively. 
 
