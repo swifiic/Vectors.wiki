@@ -90,10 +90,9 @@ video_record_2L.sh    - called by src_cron_video.sh to generate the video with 2
 push_at_src.sh        - called by src_cron_video.sh to push content to device
 rcvr_cron.sh          - script scheduled on destination / sink / receiver to pull out the video bundles
 txfr_at_dest.sh       - called by rcvr_cron.sh to pull files and generate the cumulative ack
-video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction```
+video_combiner.sh     - at destination to create video using the received payloads and metadata from extraction
 ```
 
 ## Capturing and Compressing Video
 
-Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed. The parameters of the video feed can be set by editing `video_record_2L.sh`. 
-
+Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed. The parameters of the video feed can be set by editing `video_record_2L.sh`.
