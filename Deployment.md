@@ -23,5 +23,6 @@ Android devices are used for transferring files over the network using Bluetooth
 
 ## Setting up Devices
 
-Setup the Android phones and the sender / receiver computer by following the instructions in the [Android Apps](https://github.com/swifiic/Vectors/wiki/Android-App) and [Ubuntu PC nodes](https://github.com/swifiic/Vectors/wiki/Ubuntu-PC-Nodes) sections respectively. 
+Setup the Android phones and the sender / receiver computer by following the instructions in the [Android Apps](https://github.com/swifiic/Vectors/wiki/Android-App) and [Ubuntu PC nodes](https://github.com/swifiic/Vectors/wiki/Ubuntu-PC-Nodes) sections respectively.
 
+Connect an Android device (with Vectors installed and running) to both the sender and receiver computer over USB. Make sure that ADB is enabled on both devices. The computers will manage files on the Android devices over ADB. The Android devices connected to the computer are used for transferring files to other Android devices in the network.
