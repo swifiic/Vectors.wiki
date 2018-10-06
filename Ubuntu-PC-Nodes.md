@@ -42,18 +42,24 @@ The source and destination scripts to generate the video bursts and decode the r
 
 #### Initial Setup
 
-Download JSVM and SHM code and unzip to appropriate folder
+Download JSVM and SHM code and unzip to appropriate folder.
+
+Clone the vectors repository in the home directory by running:
+
+```
+git clone https://github.com/swifiic/Vectors.git
+```
 
 First runs `setup_asroot.sh` with `sudo`: 
 
 ```
-sudo bash setup_asroot.sh $HOME/vectors/server
+sudo bash setup_asroot.sh $HOME/Vectors/server
 ```
 
 Then run `setup.sh`:
 
 ```
-bash setup.sh $HOME/vectors/server $HOME/Downloads/SHM-12.4 $HOME/Downloads/JSVM-master/JSVM
+bash setup.sh $HOME/Vectors/server $HOME/Downloads/SHM-12.4 $HOME/Downloads/JSVM-master/JSVM
 ```
 
 #### Running the cron job
