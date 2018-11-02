@@ -21,7 +21,7 @@ On the source computer, run `./setup_sender.sh` and follow the on-screen prompts
 
 On the destination node, run `./setup_receiver.sh`.
 
-These scripts will create all the required folder hierarchy in `/var/spool/vectors` and will download and compile all the requisite libraries. Once the setup is completed, the corresponding scripts are added to the crontab of the source and destination node.
+These scripts will create the required folder hierarchy in `/var/spool/vectors`. It will also download and compile all the requisite libraries. Once the setup is completed, the corresponding scripts are added to the crontab of the source and destination node.
 
 ### Manual Setup (The Hard Way)
 
