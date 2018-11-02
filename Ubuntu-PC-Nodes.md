@@ -6,7 +6,26 @@ The code for the Ubuntu PC nodes (sender and receiver) are split among three fol
 
 ## Installation
 
-### Install SHVC
+Select two Ubuntu x86 computers for the source (video recording node) and destination node (video receiving node). Ideally, the source node should be fairly powerful to encode video. Recommended specifications can be found on the Deployment wiki page.
+
+### Quick Setup (Recommended)
+
+First clone the Vectors folder and navigate to the scripts directory using:
+
+```
+git clone https://github.com/swifiic/Vectors.git
+cd server/scripts
+```
+
+On the source computer, run `./setup_sender.sh` and follow the on-screen prompts for installing all the files.
+
+On the destination node, run `./setup_receiver.sh`.
+
+These scripts will create all the required folder hierarchy in `/var/spool/vectors` and will download and compile all the requisite libraries. Once the setup is completed, the corresponding scripts are added to the crontab of the source and destination node.
+
+### Manual Setup (The Hard Way)
+
+#### Install SHVC
 
 Checkout the code from SVN:
 
@@ -17,7 +36,7 @@ svn export https://hevc.hhi.fraunhofer.de/svn/svn_SHVCSoftware/tags/SHM-12.4/ SH
 Build the code:
 
 ```
-cd /path/to/SHM-12.4/build/linux
+cd SHM-12.4/build/linux
 make
 ```
 
@@ -32,15 +51,13 @@ git clone https://github.com/floriandejonckheere/jsvm.git
 Build the code:
 
 ```
-cd /path/to/JSVM/H264Extension/build/linux
+cd jsvm/JSVM/H264Extension/build/linux
 make
 ```
 
-### Setup Scripts
+#### Setup Scripts
 
 The source and destination scripts to generate the video bursts and decode the received video chunk files.
-
-#### Initial Setup
 
 Download JSVM and SHM code and unzip to appropriate folder.
 
@@ -53,7 +70,7 @@ git clone https://github.com/swifiic/Vectors.git
 First runs `setup_asroot.sh` with `sudo`: 
 
 ```
-sudo bash setup_asroot.sh $HOME/Vectors/server
+sudo bash setup_asroot.sh
 ```
 
 Then run `setup.sh`:
@@ -62,11 +79,11 @@ Then run `setup.sh`:
 bash setup.sh $HOME/Vectors/server $HOME/Downloads/SHM-12.4 $HOME/Downloads/JSVM-master/JSVM
 ```
 
-#### Running the cron job
+#### Adding Entries to Crontab
 
 Add new cron job to `crontab`: `crontab –e`
 
-An example command would be `*/5 * * * * /path/to/script.sh`. This would mean that the shell script will exactly execute every five minutes.
+An example command would be `*/5 * * * * /path/to/script.sh`. This would mean that the shell script will execute every five minutes.
 
 To save the changes to the `crontab` that you just made, hit `ESC` key, and
 then type `:w` followed by `:q` to exit.
@@ -82,7 +99,7 @@ The CFG files are copied into `/var/spool/vectors/cfg`
 The recorded samples are stored in `/var/spool/vectors/rec`
 There is a file named counter which takes care of the sample sequence number. It is located at `/var/spool/vectors/counter`
 
-#### Details of Script Files
+### Details of Script Files
 
 ```
 setup_asroot.sh       - first file to be run for installation with sudo to create the required folders
@@ -101,4 +118,6 @@ video_combiner.sh     - at destination to create video using the received payloa
 
 ## Capturing and Compressing Video
 
-Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed. The parameters of the video feed can be set by editing `video_record_2L.sh`.
+Connect a Video4Linux2 compatible webcam to the sender PC. Such webcams will have the device identifier as `/dev/video` in Linux. By default, `/dev/video0` is used for capturing the video feed. The parameters of the video feed can be set by editing the `config` file in the `scripts` folder.
+
+Android tablets with ADB enabled should be connected to both the source and destination PC to allow other Android devices to exchange files.
