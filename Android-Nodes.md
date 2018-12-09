@@ -1,10 +1,10 @@
-Vectors consists of an Android app used for making the DTN of Android devices. It uses the Android Nearby API for autonomously connecting Android devices using a combination of Bluetooth and Wi-Fi direct.
+Vectors uses an Android app for connecting Android devices automatically. We used the [Android Nearby](https://developers.google.com/nearby/connections/android/get-started) API connecting Android devices using a combination of Bluetooth and Wi-Fi direct.
 
 ## Requirements
 
-* Android Version: 7.0+ (API 24+). Nearby support starts from Android 6.0, yet devices on 6.x have had issues with running Vectors
+* Android Version: 7.0+ / API 24+ (Android Nearby is *technically*  supported from 6.0 onwards, but there have been some issues with devices on 6.0)
 
-### Tested and Recommended Android Devices
+### Tested Android Devices
 
 * Xiaomi Redmi Note 4
 * Moto G5(S/+)
@@ -14,7 +14,7 @@ Vectors consists of an Android app used for making the DTN of Android devices. I
 * Nexus 9
 * One Plus 5(T)
 
-The major limiting factor is the device's ability to keep the Bluetooth connection active once connected to another device. Due to the device firmware's energy management features, the Bluetooth radio may not be active long enough for stable connections. This is largely vendor specific. Oppo phones have had several issues when it comes to this.
+The limiting factor is the device's ability to keep the Bluetooth connection active once connected to another device. The Bluetooth radio may not be active long enough for stable connections. This is largely vendor specific. Oppo smartphones have had several issues when it comes to this.
 
 ## Installation
 
@@ -26,9 +26,9 @@ It can also be built from source by importing the project in Android Studio afte
 
 After installing, launch the app on all the participating devices. The following permissions are required:
 
-* Location - for Nearby Connections
-* File Access - for writing files to the internal storage directory
-* Contacts (optional) - for extracting the device user's E-mail ID
+* **Location** (Required) - for Nearby Connections
+* **File Access** (Required) - for writing video chunk and log files to the internal storage directory
+* **Contacts** (Optional) - for obtaining the device user's E-mail ID for logging
 
 Press the 'Start Broadcasting' button to start searching for other devices running Vectors. On finding another device with Vectors running, the two devices will automatically try to negotiate a connection. Once the two devices are successfully connected, they will exchange the lists of video chunks available on each. These video chunks are transferred till both the devices have the same files (copy counts of video chunks permitting) or till the Bluetooth connection sporadically disconnects.
 
