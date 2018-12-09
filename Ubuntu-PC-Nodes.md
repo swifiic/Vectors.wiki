@@ -6,11 +6,11 @@ The code for the Ubuntu PC nodes (sender and receiver) are split among three fol
 
 ## Installation
 
-Select two Ubuntu x86 computers for the source (video recording node) and destination node (video receiving node). Ideally, the source node should be fairly powerful to encode video. Recommended specifications can be found on the Deployment wiki page.
+Pick two Ubuntu x86_64 computers for the source (video recording) and destination nodes (video decoding). Recommended specifications can be found on the Deployment wiki page.
 
 ### Quick Setup (Recommended)
 
-First clone the Vectors folder and navigate to the scripts directory using:
+Clone the Vectors folder and navigate to the scripts directory using:
 
 ```
 git clone https://github.com/swifiic/Vectors.git
